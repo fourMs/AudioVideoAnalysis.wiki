@@ -1,7 +1,6 @@
 # Get started with AudioVideoAnalysis!
 
 ![app](/img/ava.jpg)
-[[/img/ava.png|app]]
 
 ## Record  
 
