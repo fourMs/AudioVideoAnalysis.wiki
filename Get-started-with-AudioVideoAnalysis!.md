@@ -98,7 +98,7 @@ Lastly, you can add **Analysis markers** by toggling the `View Display Markers` 
 
 ## Export your recordings
 
-An important feature of the 2.0 version of AudioVideoAnalysis is the ability to export the images we create. It is important to note here that **the applications post-recording processing abilities are in place such that we can find good images to export for further analysis.**
+An important feature of the 2.0 version of AudioVideoAnalysis is the ability to export the images. It is important to note here that **the applications post-recording processing abilities are in place such that we can find good images to export for further analysis.**
 
 
 [[/figures/14-export-options.jpg|expop]]
