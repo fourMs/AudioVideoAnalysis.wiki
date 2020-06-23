@@ -1,4 +1,4 @@
-## Record Audio and Video
+# Get started with AudioVideoAnalysis!
 
 AudioVideoAnalysis is designed for realtime spectral analysis of video and audio. by clicking **record**, you record said information onto the applications Display Window. Alternatively, hit the `spacebar` to toggle recording on or off.
 
