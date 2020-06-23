@@ -1,12 +1,13 @@
 # Get started with AudioVideoAnalysis!
 
-![app](/figures/ava.jpg)
-
 ## Record  
 
 AudioVideoAnalysis is designed for realtime spectral analysis of video and audio. by clicking **record**, you record said information onto the applications Display Window. Alternatively, hit the `spacebar` to toggle recording on or off.
 
 ![rec](/figures/1-record.gif)
+
+
+[[/figures/1-record.gif|yeah]]
 
 ## Device parameters
 
