@@ -70,7 +70,7 @@ The application also features several display parameters that enable you to pre-
 [[/figures/9-display-parameters.jpg|display]]
 
 
-**Rate** controls how long it takes the spectral recordings to reach the end of the display window, or from x-min to x-max, effectively controlling the printing rate of the recording. Thus, a *higher* rate value will result in a *shorter* display length. This `Total Display Time` is dynamically expressed in seconds in the Display section of the UI.  
+**Rate** controls how long it takes the spectral recordings to reach the end of the display window, or from x-min to x-max, effectively controlling the printing rate of the recording. Thus, a *higher* rate value will result in a *shorter* display length. This `Total Display Time` is dynamically expressed in seconds in the display section of the UI.  
 
 
 [[/figures/10-rate.jpg|rate]]
@@ -82,13 +82,13 @@ There are also more display options in the **Menubar**.
 [[/figures/11-menubar-display-options.jpg|displaymenu]]
 
 
-`Bring Display to Front` will enable your display window to always be in front of the app UI. Underneath this option, you find 4 different **viewing options**. These toggle different ways to view your spectral recording in the display window.
+The `Bring Display to Front` options will enable your display window to be glued to the front of your screen. Underneath, you will find 4 different **viewing options**. These toggle different ways to view your spectral recording in the display window.
 
 
 [[/figures/12-view-options.gif|viewoption]]
 
 
-Lastly, you can add **Analysis markers** by toggling the `View Display Markers` and `View Display Grid` options. Furthermore, by configuring the `Grid Size` parameter in the app UI, you can change the size of your analysis grid. Beware that a grid size of 6 corresponds to a visible 4x4 grid. This is because it requires 6 vertical and horizontal lines to generate a 4x4 grid.
+Lastly, you can add **analysis markers** by toggling the `View Display Markers` and `View Display Grid` options. Furthermore, by configuring the `grid Size` you can change the size of your analysis grid. Beware that a grid size of 6 corresponds to a visible 4x4 grid. This is because it requires 6 vertical and horizontal lines to generate a 4x4 grid.
 
 
 [[/figures/13-analysis-markers.gif|analysismarker]]
@@ -98,7 +98,7 @@ Lastly, you can add **Analysis markers** by toggling the `View Display Markers` 
 
 ## Export your recordings
 
-An important feature of the 2.0 version of AudioVideoAnalysis is the ability to export the images. It is important to note here that **the applications post-recording processing abilities are in place such that we can find good images to export for further analysis.**
+An important feature of AudioVideoAnalysis is the ability to export the images we create. Here, the applications post-recording processing abilities come in handy! By using these features we can find good images to export for further analysis.
 
 
 [[/figures/14-export-options.jpg|expop]]
