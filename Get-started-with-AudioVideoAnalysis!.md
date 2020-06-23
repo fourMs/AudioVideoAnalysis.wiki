@@ -82,13 +82,13 @@ There are also more display options in the **Menubar**.
 [[/figures/11-menubar-display-options.jpg|displaymenu]]
 
 
-`Bring Display to Front` will enable your display window to always be in front of the app UI. Underneath this option, you find 4 different **Viewing options**. These toggle different ways to view your spectral recording in the display window.
+`Bring Display to Front` will enable your display window to always be in front of the app UI. Underneath this option, you find 4 different **viewing options**. These toggle different ways to view your spectral recording in the display window.
 
 
 [[/figures/12-view-options.gif|viewoption]]
 
 
-Lastly, you can add **Analysis markers** to our display window by toggling the `View Display Markers` and `View Display Grid` options. Furthermore, by configuring the `Grid Size` knob in the application UI, you can change the size of your analysis grid. Beware that a grid size of 6 corresponds to a visible 4x4 grid on our display window. This is because it requires 6 vertical and horizontal lines to generate a 4x4 grid.
+Lastly, you can add **Analysis markers** by toggling the `View Display Markers` and `View Display Grid` options. Furthermore, by configuring the `Grid Size` parameter in the app UI, you can change the size of your analysis grid. Beware that a grid size of 6 corresponds to a visible 4x4 grid. This is because it requires 6 vertical and horizontal lines to generate a 4x4 grid.
 
 
 [[/figures/13-analysis-markers.gif|analysismarker]]
