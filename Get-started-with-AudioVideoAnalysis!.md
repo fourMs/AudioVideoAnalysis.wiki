@@ -1,4 +1,4 @@
-## Record  
+## Record Audio and Video
 
 AudioVideoAnalysis is designed for realtime spectral analysis of video and audio. by clicking **record**, you record said information onto the applications Display Window. Alternatively, hit the `spacebar` to toggle recording on or off.
 
@@ -8,7 +8,7 @@ AudioVideoAnalysis is designed for realtime spectral analysis of video and audio
 
 ## Device parameters
 
-Before recording, make sure you have selected your desired device parameters. These include `camera device`, `camera format (resolution) and general audio settings` such as audio device, samplerate, buffersize etc. The `refreshDevices` feature in the video section lets you refresh the video device list if you connect new video hardware to you computer while the application is running.   
+Before recording, make sure you have selected your desired device parameters. These include `camera device`, `camera format (resolution) and general audio settings` such as audio device, samplerate, buffersize, etc. The `refreshDevices` feature in the video section lets you refresh the video device list if you connect new video hardware to your computer while the application is running.   
 
 
 [[/figures/2-device-parameters.jpg|devices]]
@@ -16,7 +16,7 @@ Before recording, make sure you have selected your desired device parameters. Th
 
 ## Audio parameters
 
-AudioVideoAnalysis features three distinct section of audio parameters which effect the spectrogram printed in the Display window. These are `audio channels`, `color` and `processing`. 
+AudioVideoAnalysis features three distinct sections of audio parameters that affect the spectrogram printed in the Display window. These are `audio channels`, `color` and `processing`. 
 
 
 [[/figures/3-audio-parameters.jpg|audio]]
@@ -46,7 +46,7 @@ AudioVideoAnalysis also features **clickpoint data retrieval** of any recorded a
 
 ## Video parameters
 
-AudioVideoAnalysis also features three distinct section of video parameters which effect the motion/videogram printed in the Display window. These are `image selector`, `color` and `filter`. There is also a preview window that lets you see how the video-feed is processed **before** being its printed on main display window.
+AudioVideoAnalysis also features three distinct sections of video parameters that affect the motion/videogram printed in the Display window. These are `image selector`, `color` and `filter`. There is also a preview window that lets you see how the video-feed is processed **before** it's printed on the main display window.
 
 
 [[/figures/7-video-parameters.jpg|video]]
@@ -54,7 +54,7 @@ AudioVideoAnalysis also features three distinct section of video parameters whic
 
 The **Image selector** lets you either view a videogram or motiongram in the display window. Both images express vertical motion over time, the only difference is that a motiongram has some additional pre-processing which further isolates motion and reduces image noise. 
 
-When recording a motiongram, we can use a **binary** or "**regular**"(unary) noise reduction filter to  reduxe unwanted noise in our video-feed. The differences between these two filters are subtle, but a general tendency is that the **binary** filter is usually more "radical" than its **regular** counterpart. The applications preview window can help us see these effects more clearly.
+When recording a motiongram, we can use a **binary** or "**regular**"(unary) noise reduction filter to reduce unwanted noise in our video-feed. The differences between these two filters are subtle, but a general tendency is that the **binary** filter is usually more "radical" than its **regular** counterpart. The preview window can help us see these effects more clearly.
 
 
 [[/figures/8-mg-filters.gif|mg]]
@@ -64,7 +64,7 @@ When recording a motiongram, we can use a **binary** or "**regular**"(unary) noi
 
 ## Display parameters
 
-The application also features several display parameters that enables you to pre-configure and view your spectral recordings in various ways. The **Display** sections features a `RefreshWindow` button that clears all content from the display window, as well as a `rate` and `grid size` function.
+The application also features several display parameters that enable you to pre-configure and view your spectral recordings in various ways. The **Display** sections feature a `RefreshWindow` button that clears all content from the display window, as well as a `rate` and `grid size` function.
 
 
 [[/figures/9-display-parameters.jpg|display]]
