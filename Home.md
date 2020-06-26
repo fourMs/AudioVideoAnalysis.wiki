@@ -1,6 +1,6 @@
 # Get started with AudioVideoAnalysis!
 
-AudioVideoAnalysis is designed for realtime spectral analysis of video and audio. by clicking **record**, you record said information onto the applications Display Window. Alternatively, hit the `spacebar` to toggle recording on or off.
+AudioVideoAnalysis is designed for realtime spectral analysis of video and audio. by clicking **record**, you record said information onto the applications display window. Alternatively, hit the `spacebar` to toggle recording on or off.
 
 
 [[/figures/1-record.gif|record]]
@@ -8,7 +8,7 @@ AudioVideoAnalysis is designed for realtime spectral analysis of video and audio
 
 ## Device parameters
 
-Before recording, make sure you have selected your desired device parameters. These include `camera device`, `camera format (resolution) and general audio settings` such as audio device, samplerate, buffersize, etc. The `refreshDevices` feature in the video section lets you refresh the video device list if you connect new video hardware to your computer while the application is running.   
+Before recording, make sure you have selected your desired device parameters. These include `camera device`, `camera format (resolution) and general audio settings` such as audio device, samplerate, buffersize, etc. The video `RefreshDevices` feature lets you refresh the video device list. This is handy if you connect new video hardware to your computer while running the application.
 
 
 [[/figures/2-device-parameters.jpg|devices]]
@@ -16,7 +16,7 @@ Before recording, make sure you have selected your desired device parameters. Th
 
 ## Audio parameters
 
-AudioVideoAnalysis features three distinct sections of audio parameters that affect the spectrogram printed in the Display window. These are `audio channels`, `color` and `processing`. 
+AudioVideoAnalysis features three distinct sections of audio parameters that affect the spectrogram printed in the Display window. These are `color`, `audio channels` and `processing`. 
 
 
 [[/figures/3-audio-parameters.jpg|audio]]
@@ -48,7 +48,7 @@ AudioVideoAnalysis also features **clickpoint data retrieval** of any recorded a
 
 ## Video parameters
 
-AudioVideoAnalysis also features three distinct video parameter sections, `image selector`, `color` and `filter`. There is also a preview window that lets you see how the video-feed is processed **before** it's printed on the main display window.
+AudioVideoAnalysis also features three distinct video parameter sections, `color`, `image selector` and `filter`. There is also a preview window that lets you see how the video-feed is processed **before** it's printed on the main display window.
 
 
 [[/figures/7-video-parameters.jpg|video]]
@@ -67,13 +67,13 @@ When recording a motiongram, you can use a **binary** or "**regular**"(unary) no
 
 ## Display parameters
 
-The application also features several display parameters that enable you to pre-configure and view your spectral recordings in various ways. The **Display** sections feature a `RefreshWindow` button that clears all content from the display window, as well as a `rate` and `grid size` function.
+Several display parameters enables you to pre-configure and view your spectral recordings in various ways. This section features a `RefreshWindow` button that clears all content from the display window, as well as a `rate` and `grid size` function.
 
 
 [[/figures/9-display-parameters.jpg|display]]
 
 
-**Rate** controls how long it takes the spectral recordings to reach the end of the display window, or from x-min to x-max, effectively controlling the printing rate of the recording. Thus, a *higher* rate value will result in a *shorter* display length. This `Total Display Time` is dynamically expressed in seconds in the display section of the UI.  
+**Rate** controls how long it takes the spectral recordings to reach the end of the display window, or from x-min to x-max, effectively controlling the printing rate of the recording. Thus, a *higher* rate value will result in a *shorter* display length. This `Total Display Time` is dynamically expressed in seconds in the display section of the UI. However, a higher rate will result in lower resolution spectral images. 
 
 
 [[/figures/10-rate.jpg|rate]]
