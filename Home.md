@@ -48,15 +48,16 @@ AudioVideoAnalysis also features **clickpoint data retrieval** of any recorded a
 
 ## Video parameters
 
-AudioVideoAnalysis also features three distinct sections of video parameters that affect the motion/videogram printed in the Display window. These are `image selector`, `color` and `filter`. There is also a preview window that lets you see how the video-feed is processed **before** it's printed on the main display window.
+AudioVideoAnalysis also features three distinct video parameter sections, `image selector`, `color` and `filter`. There is also a preview window that lets you see how the video-feed is processed **before** it's printed on the main display window.
 
 
 [[/figures/7-video-parameters.jpg|video]]
 
 
-The **Image selector** lets you either view a videogram or motiongram in the display window. Both images express vertical motion over time, the only difference is that a motiongram has some additional pre-processing which further isolates motion and reduces image noise. 
+You can view either a motiongram or a videogram in the display window by toggling the **image selector**. Both images express vertical motion over time, the only difference is that a motiongram has some additional pre-processing which further isolates motion and reduces image noise. 
 
-When recording a motiongram, we can use a **binary** or "**regular**"(unary) noise reduction filter to reduce unwanted noise in our video-feed. The differences between these two filters are subtle, but a general tendency is that the **binary** filter is usually more "radical" than its **regular** counterpart. The preview window can help us see these effects more clearly.
+
+When recording a motiongram, you can use a **binary** or "**regular**"(unary) noise reduction filter to reduce unwanted noise in our video-feed. The differences between these two filters are subtle, but a general tendency is that the **binary** filter is usually more "radical" than its **regular** counterpart. The preview window can help us see these effects more clearly.
 
 
 [[/figures/8-mg-filters.gif|mg]]
