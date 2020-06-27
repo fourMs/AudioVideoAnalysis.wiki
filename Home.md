@@ -30,7 +30,7 @@ The **logarithmic** dial controls how logarithmic we want our spectrogram freque
 [[/figures/4-logfreq.gif|logfreq]]
 
 
-the **spectral blur** effect is, in principle, a vector-sized delay and can be used to create more generalized images of the audio amplitude and frequency content. The spectral blur has 3 modes: `no blur` - `blur` - `lots of blur`. 
+the **spectral blur** is essentially a short vector-sized spectral delay that can be used to create more generalized images of the audio amplitude and frequency content. The spectral blur has 3 modes: `no blur` - `blur` - `lots of blur`. 
 
 
 [[/figures/5-spectral-blur.jpg|spectral]]
