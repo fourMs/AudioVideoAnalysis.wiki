@@ -48,7 +48,7 @@ AudioVideoAnalysis also features **clickpoint data retrieval** of any recorded a
 
 ## Video parameters
 
-To process the video-feed, you also have three distinct video parameter sections; `color`, `image selector` and `filter`. Additionally, a preview window lets you see how the video-feed is processed **before** it's printed onto the display window.
+You also have three video parameter sections to process the spectral video printing. These are `color`, `image selector` and `filter`. Additionally, a preview window lets you see how the video-feed is processed **before** it's printed onto the display window.
 
 
 [[/figures/7-video-parameters.jpg|video]]
