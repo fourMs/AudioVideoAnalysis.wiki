@@ -8,7 +8,7 @@ AudioVideoAnalysis is designed for realtime spectral analysis of video and audio
 
 ## Device parameters
 
-Before recording, make sure you have selected your desired device parameters. These include `camera device`, `camera format (resolution) and general audio settings` such as audio device, samplerate, buffersize, etc. The video `RefreshDevices` feature lets you refresh the video device list. This is handy if you connect new video hardware to your computer while running the application.
+Before recording, make sure you configure your device parameters. These include `camera device`, `camera format (resolution) and general audio settings` such as audio device, samplerate, buffersize, etc. The video `RefreshDevices` feature lets you refresh the video device list. This is handy if you connect new video hardware to your computer while running the application.
 
 
 [[/figures/2-device-parameters.jpg|devices]]
