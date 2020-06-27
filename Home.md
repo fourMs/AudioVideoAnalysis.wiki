@@ -16,7 +16,7 @@ Before recording, make sure you configure your device parameters. These include 
 
 ## Audio parameters
 
-AudioVideoAnalysis features three distinct sections of audio parameters that affect the spectrogram printed in the Display window. These are `color`, `audio channels` and `processing`. 
+There are three distinct sections of audio parameters that each affect the display window spectrogram in varying ways. These are `color`, `audio channels` and `processing`. 
 
 
 [[/figures/3-audio-parameters.jpg|audio]]
