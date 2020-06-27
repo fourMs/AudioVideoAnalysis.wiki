@@ -21,7 +21,7 @@ There are three distinct sections of audio parameters that each affect the displ
 
 [[/figures/3-audio-parameters.jpg|audio]]
 
-The **audio channels** tabs decide which audio channels to use for our analysis. This can be handy if you have multiple active channels but you only want to analyze the spectral content of specific channels. In these cases, the **monitor** tab is quite useful. It enables you to monitor the incoming audio signal pre-recording.
+The **audio channel** tabs decide which audio input channels to use for your analysis. This can be handy if you have multiple active channels but you only want to analyze the spectral content of specific channels. In these cases, the **monitor** tab is quite useful. It enables you to monitor the incoming audio signal pre-recording.
 
 
 The **logarithmic** dial controls how logarithmic we want our spectrogram frequency distribution to be. A *higher* logarithmic value will create a steeper logarithmic curve along the Y-axis of the spectrogram. 
