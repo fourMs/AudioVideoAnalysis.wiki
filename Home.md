@@ -48,7 +48,7 @@ AudioVideoAnalysis also features **clickpoint data retrieval** of any recorded a
 
 ## Video parameters
 
-AudioVideoAnalysis also features three distinct video parameter sections, `color`, `image selector` and `filter`. There is also a preview window that lets you see how the video-feed is processed **before** it's printed on the main display window.
+To process the video-feed, you also have three distinct video parameter sections; `color`, `image selector` and `filter`. Additionally, a preview window lets you see how the video-feed is processed **before** it's printed onto the display window.
 
 
 [[/figures/7-video-parameters.jpg|video]]
@@ -57,7 +57,7 @@ AudioVideoAnalysis also features three distinct video parameter sections, `color
 You can view either a motiongram or a videogram in the display window by toggling the **image selector**. Both images express vertical motion over time, the only difference is that a motiongram has some additional pre-processing which further isolates motion and reduces image noise. 
 
 
-When recording a motiongram, you can use a **binary** or "**regular**"(unary) noise reduction filter to reduce unwanted noise in our video-feed. The differences between these two filters are subtle, but a general tendency is that the **binary** filter is usually more "radical" than its **regular** counterpart. The preview window can help us see these effects more clearly.
+When recording a motiongram, you can use a **binary** or "**regular**"(unary) noise reduction filter to reduce unwanted noise in your video-feed. The differences between these two filters are subtle, but a general tendency is that the **binary** filter is usually more "radical" than its **regular** counterpart. The preview window can help us see these effects more clearly.
 
 
 [[/figures/8-mg-filters.gif|mg]]
@@ -67,13 +67,13 @@ When recording a motiongram, you can use a **binary** or "**regular**"(unary) no
 
 ## Display parameters
 
-Several display parameters enables you to pre-configure and view your spectral recordings in various ways. This section features a `RefreshWindow` button that clears all content from the display window, as well as a `rate` and `grid size` function.
+Several display parameters enable you to pre-configure and view your spectral recordings in various ways. This section features a `RefreshWindow` button that clears all content from the display window, as well as a `rate` and `grid size` function.
 
 
 [[/figures/9-display-parameters.jpg|display]]
 
 
-**Rate** controls how long it takes the spectral recordings to reach the end of the display window, or from x-min to x-max, effectively controlling the printing rate of the recording. Thus, a *higher* rate value will result in a *shorter* display length. This `Total Display Time` is dynamically expressed in seconds in the display section of the UI. However, a higher rate will result in lower resolution spectral images. 
+**Rate** controls how long it takes the spectral recordings to reach the end of the display window, or from x-min to x-max, effectively controlling the printing rate of the recording. Thus, a *higher* rate value will result in a *shorter* display length. This `Total Display Time` is dynamically expressed in seconds in the display section of the UI. However, a higher rate will also result in lower resolution spectral images. 
 
 
 [[/figures/10-rate.jpg|rate]]
@@ -85,13 +85,13 @@ There are also more display options in the **Menubar**.
 [[/figures/11-menubar-display-options.jpg|displaymenu]]
 
 
-The `Bring Display to Front` options will enable your display window to be glued to the front of your screen. Underneath, you will find 4 different **viewing options**. These toggle different ways to view your spectral recording in the display window.
+The `Bring Display to Front` option will glue your display window to the front of your screen. Underneath, you will find 4 different **viewing options**. These toggle different ways to view your spectral recordings in the display window.
 
 
 [[/figures/12-view-options.gif|viewoption]]
 
 
-Lastly, you can add **analysis markers** by toggling the `View Display Markers` and `View Display Grid` options. Furthermore, by configuring the `grid Size` you can change the size of your analysis grid. Beware that a grid size of 6 corresponds to a visible 4x4 grid. This is because it requires 6 vertical and horizontal lines to generate a 4x4 grid.
+Lastly, you can add **analysis markers** by toggling the `View Display Markers` and `View Display Grid` options. Furthermore, by configuring the `grid size` you can change the size of your analysis grid. Beware that a grid size of 6 corresponds to a visible 4x4 grid. This is because it requires 6 vertical and horizontal lines to generate a 4x4 grid.
 
 
 [[/figures/13-analysis-markers.gif|analysismarker]]
